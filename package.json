@@ -1,0 +1,15 @@
+{
+  "name": "devdocs-ai-workspace",
+  "private": true,
+  "description": "DevDocs AI - Full-stack developer documentation knowledge platform",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:worker": "npm --prefix backend run worker:dev",
+    "build": "npm --prefix frontend run build && npm --prefix backend run build",
+    "lint": "npm --prefix frontend run lint && npm --prefix backend run lint",
+    "typecheck": "npm --prefix frontend run typecheck && npm --prefix backend run typecheck",
+    "test": "npm --prefix frontend run test && npm --prefix backend run test",
+    "seed": "npm --prefix backend run seed"
+  }
+}
