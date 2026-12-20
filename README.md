@@ -1,4 +1,4 @@
-# DevDocs AI
+# DEVDOCS-AI
 
 DevDocs AI is a full-stack developer knowledge platform that enables engineering teams to upload technical documentation (PDF, Markdown, plain text) or sync documentation from GitHub repositories, process and index contents into MongoDB with dense vector embeddings, ask grounded technical questions via Retrieval-Augmented Generation (RAG), and inspect verified source citations.
 
